@@ -1,7 +1,8 @@
 deviceinfo_name="Redmi 9A"
 deviceinfo_manufacturer="Xiaomi"
 deviceinfo_codename="dandelion"
-deviceinfo_arch="aarch64"
+deviceinfo_arch="arm"
+deviceinfo_kernel_arch="aarch64"
 deviceinfo_halium_version=10
 deviceinfo_kernel_source="https://gitlab.com/ubports/community-ports/android10/xiaomi-redmi-9c/kernel-xiaomi-mt6765"
 deviceinfo_kernel_source_branch="halium-10.0"
