@@ -1,0 +1,12 @@
+dandelion:
+  Vendor: Xiaomi
+  PrettyName: Redmi 9A
+  DeviceType: phone
+  GridUnit: 21
+  SupportedOrientations:
+    - Portrait
+    - Landscape
+    - InvertedLandscape
+  BacklightSysfsPath: "/sys/class/leds/lcd-backlight"
+  FlashlightSysfsPath: "/sys/class/leds/flashlight/brightness"
+  FlashlightSwitchPath: "/sys/class/leds/flashlight/brightness"
