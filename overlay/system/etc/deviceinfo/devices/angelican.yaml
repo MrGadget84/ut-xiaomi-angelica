@@ -1,0 +1,10 @@
+angelica:
+  Vendor: Xiaomi
+  PrettyName: Redmi 9C
+  DeviceType: phone
+  GridUnit: 14
+  SupportedOrientations:
+    - Portrait
+    - Landscape
+    - InvertedLandscape
+  PulseaudioModulesDroid_ExtraCardArgs: "rate=48000 quirks=-output_fast,+no_hw_volume"
